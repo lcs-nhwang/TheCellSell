@@ -9,8 +9,7 @@ import Foundation
 import Foundation
  
 // 1. Input
- 
-// Get number of daytime minutes
+
 var dayTimeMinutes = 0
 var eveningMinutes = 0
 var weekendMinutes = 0
